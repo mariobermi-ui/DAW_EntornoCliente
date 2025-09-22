@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <p>
+            En el caso que se nos ha entregado; la entrada de un código para tener acceso a una página web,
+            he llegado a una solución.
+        </p>
+        <p>
+            Generamos el código  con un nº aleatorio,el cual podemos guardar para evitar generar codigos repetidos, comparando el numero generado con los ya guardados y si se repite con alguno que se vuelva a generar una vez lo tengamos,
+            creamos una variable de tipo número a modo de contador, con el valor de la cantidad de usos que queramos para ese código.
+
+            Cada vez que se reciba desde el servidor una señal de que x código ha sido utilizado, el contador correspondiente a ESE código deberá bajar, y al llegar a 0 inutilizarse,
+            adicionalmente, cuando llegue a 0, con una condicional podemos hacer que se guarde la fecha y hora actual y así tendremos cuando se utilizó el ultimo uso de ese código, por si decidiesemos mostrarlo en la pagina
+
+        </p>
+        <p>
+            En el caso del html deberíamos hacer una página funcional con sus inpunts correspondientes, y un botón que nos permita enviar la información,
+            esta deberá ser captada por el servidor. esta señal llega al servidor que cambia de la base de datos el numero que actua de código.
+
+            Dando la señal, lo que hará que el codigo enviado baje su contador de usos en 1.
+        </p>
+    </body>
+</html>
